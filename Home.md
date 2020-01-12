@@ -1,19 +1,15 @@
+![](http://www.opa.msstate.edu/identity/images/msstate-maroon.png)
 
-
-## Welcome to the SOEN341-UC2 wiki!
-This is the repository for GROUP UC2 for Winter 2018 SOEN 341. The project involves making a question and answers website similar to StackOverflow while adding innovative features to make it better. All discussion and documentation concerning the project can be found in this GitHub repository. Software process followed is the agile methodology.
+## Welcome to the Introduction to Software Engineering wiki!
+This is the repository for **GROUP 1** Software Engineering class. The project involves making a Twitter-like website that supports basic Twitter functionalities. All discussion and documentation concerning the project can be found in this GitHub repository. Software process followed is the agile methodology.
 
 # Team Members
 | Names               | GitHub username          | Student ID  |
 | ------------------- |:------------------:      | -----------:|
-| Conor Geoghegan     | `CogNoman`               | 40032571    |
-| Daniel Minkin       | `dminkin`                | 27630190    |
-| Kevin Ye            | `Keverdose`              | 40000926    |
-| Line Ghanem         | `LineG`                  | 27280076    |
-| Marc-antoine Dubé   | `marcantoine1`           | 40001791    |
-| Nadelina Georgieva  | `nadelinageorgieva`      | 27764456    |
-| Rob Drury           | `RjDrury`                | 40005181    |
-| Tyler Delaportas    | `TDDEL`                  | 29720766    |
+| Quoc Anh Do         | `aqd14`                  | 40032571    |
+| Team member 1       | `chris`                  | 27630190    |
+| Team member 2       | `alex`                   | 40000926    |
+| Team member 3       | `LineG`                | 27280076    |
 
 
 ## Overview
