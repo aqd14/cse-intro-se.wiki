@@ -1,4 +1,4 @@
-## Sprint 2; User Stories
+## Sprint #2: User Stories
 
 ### [Creating sign up/log in interface](https://github.com/aqd14/cse-intro-se/issues/10)
 * As a new user, I want to be able to create a profile on the website.
